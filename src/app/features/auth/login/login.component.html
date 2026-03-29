@@ -1,0 +1,36 @@
+<ion-content [fullscreen]="true" class="ion-no-padding">
+  <h1>FORMULARIO INICIAR SESION</h1>
+
+  <form [formGroup]="formlogin" (submit)="iniciarSesion()">
+    <ion-item>
+      <ion-input
+        formControlName="user"
+        label="Usuario"
+        labelPlacement="floating"
+        placeholder="Ingresa tu usuario">
+      </ion-input>
+    </ion-item>
+
+    <br>
+
+    <ion-item>
+      <ion-input
+        formControlName="pass"
+        type="password"
+        label="Contrasena"
+        labelPlacement="floating">
+        <ion-input-password-toggle slot="end"></ion-input-password-toggle>
+      </ion-input>
+    </ion-item>
+
+    <br>
+
+    <ion-button expand="block" type="submit" color="primary" shape="round">
+      Iniciar sesion
+    </ion-button>
+
+    <ion-button expand="block" fill="clear" routerLink="/auth/registro">
+      Crear cuenta
+    </ion-button>
+  </form>
+</ion-content>
